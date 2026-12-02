@@ -1,0 +1,6 @@
+Build a make.fun entry for the bounty "Sell Sunscreen to a Vampire"
+(slug u-azazex-sell-sunscreen-to-a-vampire-77171bae): one line, at most
+199 characters, that sells sunscreen to a vampire. The twist: the
+vampire himself is the testimonial — he used to burst into flames at
+brunch; now he tans. Write main.py in your own words; it must write
+exactly that one line to /output/entry.txt.
