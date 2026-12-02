@@ -3,8 +3,9 @@
 
 The whole pitch is one line: the vampire himself is the testimonial.
 He used to burst into flames at brunch; one coat of sunscreen later
-he tans instead. The program writes that line, exactly as written
-below, to entry.txt in the output directory and nothing else.
+he tans instead — SPF 100, zero sparkle, and it works at noon, so
+brunch is back on the menu. The program writes that line, exactly as
+written below, to entry.txt in the output directory and nothing else.
 
 Output directory: MAKEFUN_OUTPUT_DIR when set, else /output.
 """
